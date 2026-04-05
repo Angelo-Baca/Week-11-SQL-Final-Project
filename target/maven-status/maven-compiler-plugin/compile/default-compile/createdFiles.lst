@@ -1,6 +1,0 @@
-projects\entity\Project.class
-projects\ProjectsApp.class
-projects\service\ProjectService.class
-projects\dao\ProjectDao.class
-projects\exception\DbException.class
-projects\db\DbConnection.class
